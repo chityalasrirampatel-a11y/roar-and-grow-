@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rorang Grow — Real Estate &amp; Home Building</title>
+  <meta
+    name="description"
+    content="Explore homes built and offered by Rorang Grow, view construction progress and natural materials, and get in touch directly."
+  />
+
+  <!-- Typography: warm editorial serif paired with clean geometric sans, with graceful local fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-link" href="#home" aria-label="Rorang Grow Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <rect width="36" height="36" rx="10" fill="#1A382B" />
+            <path
+              d="M9 19.5L18 11.5L27 19.5V26.5H9V19.5Z"
+              stroke="#FBF8F3"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M18 26.5V19.5C18 17.5 19.6 15.8 21.8 15.8C21.8 18 20.1 19.8 18 19.8"
+              stroke="#D67A59"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="brand.name">Rorang Grow</span>
+          <span class="brand-tagline" data-bind="brand.tagline">Real Estate &amp; Home Building</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#homes" class="nav-link">Homes</a>
+        <a href="#our-work" class="nav-link">Our Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#contact"
+          class="btn btn-terracotta btn-sm call-trigger"
+          data-call-button
+          aria-label="Call Rorang Grow"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span data-bind="contact.callButtonLabel">Call Us</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile navigation">
+          <a href="#home" class="mobile-nav-link">Home</a>
+          <a href="#homes" class="mobile-nav-link">Homes</a>
+          <a href="#our-work" class="mobile-nav-link">Our Work</a>
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+
+        <div class="mobile-nav-cta">
+          <span class="mobile-phone-label">Direct Phone</span>
+          <strong class="mobile-phone-value" data-bind="contact.phoneDisplay">[PHONE NUMBER]</strong>
+          <a href="#contact" class="btn btn-terracotta btn-block call-trigger" data-call-button>
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Call Us</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: HOME (HERO) -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-bind="hero.eyebrow">Rorang Grow · Real Estate &amp; Home Building</p>
+          <h1 class="hero-title" id="hero-heading" data-bind="hero.headline">
+            Warm, Lasting Homes Built with Honest Craft.
+          </h1>
+          <p class="hero-intro" data-bind="hero.intro">
+            Rorang Grow builds and offers thoughtfully planned residences rooted in natural materials,
+            careful site work, and straightforward communication.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#homes" class="btn btn-primary btn-lg">
+              <span data-bind="hero.primaryCtaLabel">Explore Our Homes</span>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+
+            <a
+              href="#contact"
+              class="btn btn-outline-warm btn-lg call-trigger"
+              data-call-button
+            >
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>
+                <span data-bind="hero.secondaryCtaLabel">Call Us</span>
+                <span class="btn-subtext" data-bind="contact.phoneDisplay">[PHONE NUMBER]</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-materials" aria-label="Natural building materials palette">
+            <span class="materials-label">Inspired by natural materials:</span>
+            <ul class="materials-chips" id="hero-materials-list"></ul>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              id="hero-image"
+              src="assets/images/hero-home.jpg"
+              alt="Warm modern residential home surrounded by greenery"
+              width="960"
+              height="720"
+            />
+            <span class="placeholder-pill hero-placeholder-pill" id="hero-placeholder-badge">
+              Prototype Visual · Replace in site-data.js
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: HOMES -->
+    <section class="section homes-section" id="homes" aria-labelledby="homes-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-bind="homes.eyebrow">Homes</p>
+            <h2 class="section-title" id="homes-heading" data-bind="homes.heading">
+              Homes Built &amp; Offered
+            </h2>
+          </div>
+          <p class="section-intro" data-bind="homes.intro">
+            Explore sample home cards below. All names, locations, prices, features, and photos are clearly marked
+            placeholders ready to be updated with your real listings.
+          </p>
+        </div>
+
+        <div class="homes-grid" id="homes-grid"></div>
+
+        <!-- Repeated Contact CTA Banner -->
+        <aside class="cta-strip" aria-label="Direct home enquiry options">
+          <div class="cta-strip-copy">
+            <h3 class="cta-strip-title" data-bind="homes.ctaBannerTitle">
+              Want to discuss a home or upcoming build?
+            </h3>
+            <p class="cta-strip-subtitle" data-bind="homes.ctaBannerSubtitle">
+              Speak directly with our team or send an enquiry to arrange a conversation.
+            </p>
+          </div>
+          <div class="cta-strip-actions">
+            <a href="#contact" class="btn btn-terracotta call-trigger" data-call-button>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Call <span data-bind="contact.phoneDisplay">[PHONE NUMBER]</span></span>
+            </a>
+            <a href="#contact" class="btn btn-outline-light">Send General Enquiry</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 3: OUR WORK -->
+    <section class="section work-section" id="our-work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-bind="workGallery.eyebrow">Our Work</p>
+            <h2 class="section-title" id="work-heading" data-bind="workGallery.heading">
+              Construction Progress, Completed Homes &amp; Materials
+            </h2>
+          </div>
+          <p class="section-intro" data-bind="workGallery.intro">
+            A visual log for project photos and short video clips. Replace the prototype placeholders below with
+            supplied site photos and MP4/WebM clips in js/site-data.js.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="work-filters" role="group" aria-label="Filter project gallery"></div>
+
+        <div class="work-grid" id="work-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ABOUT -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow" data-bind="about.eyebrow">About Rorang Grow</p>
+          <h2 class="section-title" id="about-heading" data-bind="about.heading">
+            Grounded in Real Estate and Careful Home Building
+          </h2>
+          <p class="about-summary" data-bind="about.summary">
+            Rorang Grow is a real estate and home-building company dedicated to building welcoming, well-crafted
+            homes with natural materials and clear, dependable communication.
+          </p>
+
+          <div class="placeholder-callout">
+            <span class="placeholder-callout-tag">Editable Copy</span>
+            <p data-bind="about.editableNote">
+              [Company Story Placeholder: Add your own background, team introduction, and regional focus here in
+              js/site-data.js.]
+            </p>
+          </div>
+
+          <div class="pillars-grid" id="about-pillars"></div>
+        </div>
+
+        <aside class="about-profile-card" aria-label="Editable company profile">
+          <div class="profile-card-header">
+            <h3>Company Overview</h3>
+            <span class="placeholder-badge">Editable Placeholders</span>
+          </div>
+
+          <dl class="profile-list" id="about-profile-list"></dl>
+
+          <div class="profile-card-footer">
+            <p class="profile-phone-caption">Direct Enquiries</p>
+            <p class="profile-phone-number" data-bind="contact.phoneDisplay">[PHONE NUMBER]</p>
+            <a href="#contact" class="btn btn-primary btn-block call-trigger" data-call-button>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Call Rorang Grow</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTACT -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-bind="contactSection.eyebrow">Contact</p>
+            <h2 class="section-title" id="contact-heading" data-bind="contactSection.heading">
+              Get in Touch With Rorang Grow
+            </h2>
+          </div>
+          <p class="section-intro" data-bind="contactSection.intro">
+            Have questions about a listed home, upcoming availability, or our construction materials? Call us
+            directly or leave a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Phone & Editable Contact Details -->
+          <div class="contact-card-dark">
+            <div class="contact-phone-box">
+              <span class="contact-box-label">Speak With Us Directly</span>
+              <p class="contact-phone-display" data-bind="contact.phoneDisplay">[PHONE NUMBER]</p>
+              <a
+                href="#contact"
+                class="btn btn-terracotta btn-lg btn-block call-trigger"
+                id="contact-call-btn"
+                data-call-button
+              >
+                <svg class="icon" viewBox="0 0 24 24" width="19" height="19" fill="none" aria-hidden="true">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>Call <span data-bind="contact.phoneDisplay">[PHONE NUMBER]</span></span>
+              </a>
+            </div>
+
+            <dl class="contact-meta-list">
+              <div class="contact-meta-item">
+                <dt>Email</dt>
+                <dd data-bind="contact.emailDisplay">[EMAIL ADDRESS]</dd>
+              </div>
+              <div class="contact-meta-item">
+                <dt>Location</dt>
+                <dd data-bind="contact.addressDisplay">[OFFICE OR SITE ADDRESS]</dd>
+              </div>
+              <div class="contact-meta-item">
+                <dt>Hours</dt>
+                <dd data-bind="contact.hoursDisplay">[OPENING HOURS]</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Simple Enquiry Form -->
+          <div class="contact-form-card" id="enquiry-form-card">
+            <div class="form-header">
+              <h3 data-bind="contactSection.formTitle">Send an Enquiry</h3>
+              <p data-bind="contactSection.formSubtitle">
+                Fill in your name, phone number, and message. This prototype shows an immediate demo confirmation
+                upon submission.
+              </p>
+            </div>
+
+            <div class="selected-home-banner" id="selected-home-banner" hidden>
+              <div>
+                <span class="selected-home-kicker">Enquiring about</span>
+                <strong id="selected-home-name"></strong>
+              </div>
+              <button
+                type="button"
+                class="selected-home-clear"
+                id="clear-selected-home"
+                aria-label="Clear selected home"
+              >
+                Clear
+              </button>
+            </div>
+
+            <form id="enquiry-form" novalidate>
+              <div class="form-group">
+                <label for="enquiry-name">Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="enquiry-name"
+                  name="name"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="enquiry-phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="enquiry-phone"
+                  name="phone"
+                  placeholder="Your phone number"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="field-error" id="error-phone" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="enquiry-message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea
+                  id="enquiry-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share which home you're interested in, questions on materials, or preferred callback time..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                Send Enquiry
+              </button>
+            </form>
+
+            <!-- Demo Confirmation Panel -->
+            <div
+              class="enquiry-confirmation"
+              id="enquiry-confirmation"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              <div class="confirmation-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+                  <circle cx="12" cy="12" r="10" fill="#1A382B" />
+                  <path
+                    d="M8 12.5l2.7 2.7L16.5 9.5"
+                    stroke="#FBF8F3"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h4>Enquiry Received (Demo Confirmation)</h4>
+              <p class="confirmation-lead" data-bind="contactSection.demoDisclaimer">
+                Prototype Demo: Your enquiry was validated and formatted locally.
+              </p>
+              <dl class="confirmation-summary" id="confirmation-summary"></dl>
+              <button type="button" class="btn btn-outline-warm" id="reset-enquiry-btn">
+                Send Another Enquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand-link brand-link-footer" href="#home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+              <rect width="36" height="36" rx="10" fill="#264C3B" />
+              <path
+                d="M9 19.5L18 11.5L27 19.5V26.5H9V19.5Z"
+                stroke="#FBF8F3"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M18 26.5V19.5C18 17.5 19.6 15.8 21.8 15.8C21.8 18 20.1 19.8 18 19.8"
+                stroke="#D67A59"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-bind="brand.name">Rorang Grow</span>
+            <span class="brand-tagline" data-bind="brand.tagline">Real Estate &amp; Home Building</span>
+          </span>
+        </a>
+        <p class="footer-note" data-bind="footer.note">
+          Prototype website for Rorang Grow. All company details, listings, prices, locations, and media placeholders
+          are editable in js/site-data.js.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#homes">Homes</a>
+        <a href="#our-work">Our Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h4>Direct Contact</h4>
+        <p class="footer-phone" data-bind="contact.phoneDisplay">[PHONE NUMBER]</p>
+        <p class="footer-meta" data-bind="contact.serviceAreaDisplay">[SERVICE AREA / REGION]</p>
+        <a href="#contact" class="btn btn-terracotta btn-sm call-trigger" data-call-button>
+          Call Us
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-bind="footer.copyrightPlaceholder">© [YEAR] Rorang Grow. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Media Lightbox Modal (for Homes & Our Work photos/videos) -->
+  <div
+    class="lightbox-backdrop"
+    id="media-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-dialog">
+      <div class="lightbox-top">
+        <div>
+          <span class="lightbox-category" id="lightbox-category"></span>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close media preview">
+          ✕
+        </button>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+
+      <div class="lightbox-bottom">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-controls" id="lightbox-nav-controls">
+          <button type="button" class="btn btn-outline-light btn-sm" id="lightbox-prev">← Prev</button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="lightbox-next">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prototype Call Placeholder Notice Toast -->
+  <div class="call-toast" id="call-toast" role="status" aria-live="polite" hidden>
+    <div class="call-toast-content">
+      <strong id="call-toast-number">[PHONE NUMBER]</strong>
+      <p id="call-toast-message"></p>
+    </div>
+    <button type="button" class="call-toast-close" id="call-toast-close" aria-label="Dismiss notice">✕</button>
+  </div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
